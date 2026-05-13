@@ -11,8 +11,9 @@ Reducir la complejidad de condicionales usando Strategy y Guard Clauses.
 | Quality Gate | Failed/Passed | Passed |
 
 ## Evidencias SonarQube
-![Dashboard antes](img/antes.png.png)
-![Dashboard despues](img/despues.png.png)
+
+![Dashboard antes](img/captura1.png)
+![Dashboard despues](img/captura2.png)
 ## Reflexion sobre Open/Closed
 El uso de Strategy permite agregar nuevos tipos de envio creando una nueva
 implementacion de `EstrategiaEnvio` sin modificar `EnvioService`. Esto mantiene
