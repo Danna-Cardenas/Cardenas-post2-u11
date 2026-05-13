@@ -3,11 +3,15 @@ package com.universidad.refactoringu11.service;
 import com.universidad.refactoringu11.domain.Pedido;
 import org.junit.jupiter.api.Test;
 
+import java.util.Map;
+
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class EnvioServiceTests {
 
-    private final EnvioService service = new EnvioService();
+    private final EnvioService service = new EnvioService(
+            Map.of("ESTANDAR", new EnvioEstandar())
+    );
 
     @Test
     void calcularEnvio_estandar_conTotalAlto_debeSerGratis() {
